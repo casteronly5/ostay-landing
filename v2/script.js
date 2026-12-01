@@ -24,7 +24,7 @@ function hydrate(site) {
   }).join('');
   if (Array.isArray(f.qr_codes)) document.getElementById('qrList').innerHTML = f.qr_codes.map(q =>
     `<figure class="qr"><img src="${esc(asset(q.image))}" alt="${esc(q.label)} QR code" loading="lazy"><figcaption>${esc(q.label)}</figcaption></figure>`).join('');
-  const pv = document.getElementById('privacyLink'); if (f.privacy_url) pv.href = f.privacy_url; else pv.hidden = true;
+  const pv = document.getElementById('privacyLink'); if (pv) { if (f.privacy_url) pv.href = f.privacy_url; else pv.parentElement.hidden = true; }
   if (site.booking_url) CONFIG.bookingUrl = site.booking_url;
 }
 

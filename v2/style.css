@@ -535,3 +535,44 @@ button,input{font:inherit;color:inherit}
   .mem__side .member-card{width:100%;margin-bottom:-48px}
   .join.join--yellow{padding-top:72px}
 }
+
+/* Hero offer (Dec 2026) */
+.hero__offer{display:flex;flex-direction:column;gap:2px;line-height:1.35}
+.hero__offer b{font-size:22px;font-weight:600;letter-spacing:-.01em}
+.hero__offer span{font-size:13px;color:#5f564e}
+@media (max-width:768px){.hero__ctas{gap:18px}.hero__offer b{font-size:19px}}
+
+/* Footer audience bar (Dec 2026) */
+.aud{justify-content:flex-start;align-items:center;gap:0 44px;flex-wrap:nowrap}
+.aud__logo{height:30px;width:auto;flex:0 0 auto;align-self:center}
+.aud__logo + .aud__group{padding-left:44px;border-left:1px solid rgba(59,47,38,.22);align-self:stretch;justify-content:center}
+.aud__group{display:flex;flex-direction:column;gap:12px;min-width:0}
+.aud__group--biz{margin-left:auto;padding-left:44px;border-left:1px solid rgba(59,47,38,.22)}
+.aud__h{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.aud__h svg{color:var(--yellow)}
+.aud__links{display:flex;align-items:center;gap:36px}
+.aud__box{background:rgba(229,169,60,.16);border-radius:14px;padding:12px 20px;gap:0}
+.aud__box .aud__link{padding:2px 22px}
+.aud__box .aud__link:first-child{padding-left:0;border-right:1px solid rgba(59,47,38,.18)}
+.aud__box .aud__link:last-child{padding-right:0}
+.aud__link{display:inline-flex;align-items:center;gap:12px;font-size:15px;font-weight:600;line-height:1.35}
+.aud__box .aud__link{font-size:13px;max-width:240px}
+.aud__link svg{color:var(--yellow);flex:0 0 auto}
+.aud__link i{font-style:normal;color:var(--yellow);transition:transform .3s var(--ease)}
+.aud__link:hover i{transform:translateX(4px)}
+.aud__legal{margin-top:18px;font-size:12px;text-align:right}
+.aud__legal[hidden]{display:none}
+@media (max-width:1100px){
+  .aud{flex-wrap:wrap;gap:28px}
+  .aud__logo{align-self:flex-start;height:28px}
+  .aud__logo + .aud__group{padding-left:0;border-left:0}
+  .aud__logo{flex-basis:100%;object-fit:contain;object-position:left}
+  .aud__group--biz{margin-left:0;padding-left:0;border-left:0}
+}
+@media (max-width:768px){
+  .aud__group{width:100%}
+  .aud__links{flex-direction:column;align-items:flex-start;gap:14px}
+  .aud__box{width:100%;padding:16px 18px;gap:14px}
+  .aud__box .aud__link{padding:0;border:0!important;max-width:none}
+  .aud__box .aud__link:first-child{padding-bottom:14px;border-bottom:1px solid rgba(59,47,38,.18)!important;width:100%}
+}
